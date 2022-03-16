@@ -1,7 +1,8 @@
-Quick start
-To start using the library, just call RgbYuv.hqxInit() first, to initialize the color lookup table needed for the magnification, and then call Hqx_[234]x.hq[234]x_rb(...) for a 2, 3 or 4 magnification of your image.
+## Quick start
+To start using the library, just call `RgbYuv.hqxInit()` first, to initialize the color lookup table needed for the magnification, and then call `Hqx_[234]x.hq[234]x_rb(...)` for a 2, 3 or 4 magnification of your image.
 
-Example
+## Example
+```java
 // Load an image
 BufferedImage bi = ImageIO.read("image.png");
 if (bi != null) {
@@ -32,3 +33,4 @@ if (bi != null) {
     // Release the lookup table
     RgbYuv.hqxDeinit();
 }
+```
